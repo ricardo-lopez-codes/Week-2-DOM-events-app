@@ -2,9 +2,17 @@
 
 A clean, responsive, high-performance vanilla JavaScript To-Do application built with zero external dependencies. Demonstrates core DOM manipulation, event delegation, state filtering, accessible UI/UX patterns, and `localStorage` persistence.
 
+[![Live Demo](https://img.shields.io/badge/Live%20Demo-Render-00B39F?style=for-the-badge&logo=render&logoColor=white)](https://task-studio.onrender.com)
 ![Visual Theme](https://img.shields.io/badge/Aesthetic-Obsidian%20Dark-0b0d10?style=for-the-badge)
 ![Tech Stack](https://img.shields.io/badge/Stack-Vanilla%20JS%20%7C%20CSS3%20%7C%20HTML5-06b6d4?style=for-the-badge)
 ![Dependencies](https://img.shields.io/badge/Dependencies-Zero-e11d48?style=for-the-badge)
+
+---
+
+## 🔗 Live Application
+
+- **Production URL:** [https://task-studio.onrender.com](https://task-studio.onrender.com)
+- **GitHub Repository:** [https://github.com/ricardo-lopez-codes/Week-2-DOM-events-app](https://github.com/ricardo-lopez-codes/Week-2-DOM-events-app)
 
 ---
 
